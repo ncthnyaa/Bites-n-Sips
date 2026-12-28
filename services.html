@@ -1,0 +1,899 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Services | Bites n' Sips</title>
+    <link rel="icon" type="image/png" href="croissant.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="croissant.png" alt="" class="logo-icon">
+                Bites n' <span>Sips.</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#about">About Us</a>
+                <a href="services.html" class="active">Our Services</a>
+                <a href="food.html">Our Menu</a>
+                <a href="track-order.html">Track Your Order</a>
+                <a href="index.html#contact">Contact Us</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">SAVOUR IT YOUR WAY</p>
+
+            <h1>
+                A Little Moment,<br>
+                <em>Your Way.</em>
+            </h1>
+
+            <p class="hero-description">
+                Whether you prefer a cosy dining experience
+                or a little goodness on the go, we have
+                something special waiting for you.
+            </p>
+
+            <a href="#services" class="primary-button">
+                Explore Our Services
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICE SELECTION -->
+    <section class="services-intro" id="services">
+
+        <p class="eyebrow">HOW WOULD YOU LIKE TO ORDER?</p>
+
+        <h2>Choose Your Experience</h2>
+
+        <p class="intro-description">
+            Select your preferred service below and let
+            us take care of the rest.
+        </p>
+
+
+        <div class="service-tabs">
+
+            <button type="button" class="tab-btn active" data-tab="reservation">
+                Table Reservation
+            </button>
+
+            <button type="button" class="tab-btn" data-tab="dinein">
+                Dine-In
+            </button>
+
+            <button type="button" class="tab-btn" data-tab="takeaway">
+                Takeaway
+            </button>
+
+        </div>
+
+
+        <!-- TABLE RESERVATION -->
+        <div class="service-panel active" id="reservation">
+
+            <div class="reservation-wrapper">
+
+                <div class="reservation-image">
+                    <div>
+                        <p>YOUR LITTLE MOMENT</p>
+                        <h3>A Table Just<br>For You.</h3>
+                    </div>
+                </div>
+
+
+                <div class="reservation-form">
+
+                    <p class="eyebrow">BOOK YOUR VISIT</p>
+
+                    <h2>Reserve a Table</h2>
+
+                    <p class="form-description">
+                        Plan ahead and enjoy a lovely moment
+                        at Bites n' Sips.
+                    </p>
+
+                    <form id="reservationForm">
+
+                        <div class="form-group">
+                            <label for="customerName">Full Name</label>
+                            <input type="text" id="customerName"
+                                placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="reservationDate">Date</label>
+                                <input type="date" id="reservationDate" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reservationTime">Time</label>
+                                <select id="reservationTime" required>
+                                    <option value="">Select time</option>
+                                    <option>10:00 AM</option>
+                                    <option>11:00 AM</option>
+                                    <option>12:00 PM</option>
+                                    <option>1:00 PM</option>
+                                    <option>2:00 PM</option>
+                                    <option>3:00 PM</option>
+                                    <option>4:00 PM</option>
+                                    <option>5:00 PM</option>
+                                    <option>6:00 PM</option>
+                                    <option>7:00 PM</option>
+                                    <option>8:00 PM</option>
+                                    <option>9:00 PM</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <select id="guests" required>
+                                    <option value="">Select guests</option>
+                                    <option>1 Guest</option>
+                                    <option>2 Guests</option>
+                                    <option>3 Guests</option>
+                                    <option>4 Guests</option>
+                                    <option>5 Guests</option>
+                                    <option>6 Guests</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reserveTable">Choose Table</label>
+                                <select id="reserveTable" required>
+                                    <option value="">Select table</option>
+                                    <option>Table 1</option>
+                                    <option>Table 2</option>
+                                    <option>Table 3</option>
+                                    <option>Table 4</option>
+                                    <option>Table 5</option>
+                                    <option>Table 6</option>
+                                    <option>Table 7</option>
+                                    <option>Table 8</option>
+                                    <option>Table 9</option>
+                                    <option>Table 10</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="reservationPhone">Phone Number</label>
+                            <input type="tel" id="reservationPhone"
+                                placeholder="+60 12-345 6789" required>
+                        </div>
+
+
+                        <button type="submit" class="primary-button full-button">
+                            Confirm Reservation →
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- DINE-IN -->
+        <div class="service-panel" id="dinein">
+
+            <div class="order-heading">
+
+                <div>
+                    <p class="eyebrow">STAY & SAVOUR</p>
+                    <h2>Enjoy Your Little Moment</h2>
+                    <p>Select your table and favourite treats.</p>
+                </div>
+
+                <div class="table-selection">
+
+                    <label for="dineTable">Your Table</label>
+
+                    <select id="dineTable">
+                        <option value="">Choose Table</option>
+                        <option>Table 1</option>
+                        <option>Table 2</option>
+                        <option>Table 3</option>
+                        <option>Table 4</option>
+                        <option>Table 5</option>
+                        <option>Table 6</option>
+                        <option>Table 7</option>
+                        <option>Table 8</option>
+                        <option>Table 9</option>
+                        <option>Table 10</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="ordering-layout">
+
+                <!-- DINE-IN MENU -->
+                <div class="product-area">
+
+                    <div class="menu-category-heading">
+                        <h3>☕ Coffee Selection</h3>
+                        <p>For your perfect coffee moment.</p>
+                    </div>
+
+                    <div class="product-grid">
+
+                        <div class="product-card">
+                            <img src="americano.jpeg" alt="Americano">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Americano</h4>
+                                <p>Rich espresso blended with hot water.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 9.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Americano" data-price="9" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="iced americano.jpeg" alt="Iced Americano">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Iced Americano</h4>
+                                <p>Espresso, cold water and ice.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 10.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Iced Americano" data-price="10" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="cafe latte.jpeg" alt="Cafe Latte">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Café Latte</h4>
+                                <p>Espresso with creamy steamed milk.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 12.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Café Latte" data-price="12" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="spanish latte.jpeg" alt="Spanish Latte">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Spanish Latte</h4>
+                                <p>Espresso mixed with sweet milk.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 13.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Spanish Latte" data-price="13" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="buttercream latte.jpeg" alt="Buttercream Latte">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Buttercream Latte</h4>
+                                <p>Signature latte with velvety buttercream.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 14.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Buttercream Latte" data-price="14" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="menu-category-heading">
+                        <h3>🥤 Non-Coffee Selection</h3>
+                        <p>Refreshing drinks for everyone.</p>
+                    </div>
+
+                    <div class="product-grid">
+
+                        <div class="product-card">
+                            <img src="matcha latte.jpeg" alt="Matcha Latte">
+                            <div class="product-info">
+                                <span>NON-COFFEE</span>
+                                <h4>Matcha Latte</h4>
+                                <p>Japanese matcha with creamy milk.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 13.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Matcha Latte" data-price="13" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="chocolate.jpeg" alt="Chocolate">
+                            <div class="product-info">
+                                <span>NON-COFFEE</span>
+                                <h4>Chocolate</h4>
+                                <p>A rich and creamy chocolate drink.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 12.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Chocolate" data-price="12" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="strawberry milk.jpeg" alt="Strawberry Milk">
+                            <div class="product-info">
+                                <span>NON-COFFEE</span>
+                                <h4>Strawberry Milk</h4>
+                                <p>Sweet strawberry and fresh milk.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 11.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Strawberry Milk" data-price="11" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="menu-category-heading">
+                        <h3>🍰 Cakes & Sweet Treats</h3>
+                        <p>A little sweetness makes everything better.</p>
+                    </div>
+
+                    <div class="product-grid">
+
+                        <div class="product-card">
+                            <img src="cheesecake.jpeg" alt="Cheesecake">
+                            <div class="product-info">
+                                <span>CAKE</span>
+                                <h4>Classic Cheesecake</h4>
+                                <p>Soft and creamy with a buttery crust.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 15.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Classic Cheesecake" data-price="15" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="chocolate cake.jpeg" alt="Chocolate Cake">
+                            <div class="product-info">
+                                <span>CAKE</span>
+                                <h4>Chocolate Cake</h4>
+                                <p>Moist chocolate cake with rich cream.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 14.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Chocolate Cake" data-price="14" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="raspberry chuox.jpeg" alt="Raspberry Choux">
+                            <div class="product-info">
+                                <span>PASTRY</span>
+                                <h4>Raspberry Choux</h4>
+                                <p>Delicate pastry with creamy filling.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 10.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Raspberry Choux" data-price="10" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="french croissant.jpeg" alt="French Croissant">
+                            <div class="product-info">
+                                <span>PASTRY</span>
+                                <h4>French Croissant</h4>
+                                <p>Freshly baked, buttery and flaky.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 8.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="French Croissant" data-price="8" data-mode="dinein">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DINE-IN CART -->
+                <aside class="cart-panel">
+
+                    <div class="cart-title">
+                        <div>
+                            <p class="eyebrow">YOUR SELECTION</p>
+                            <h3>Your Order</h3>
+                        </div>
+
+                        <span class="cart-count" id="dineCount">0</span>
+                    </div>
+
+                    <div class="cart-items" id="dineCartItems">
+                        <div class="empty-cart">
+                            <span>♡</span>
+                            <p>Your cart is waiting.</p>
+                            <small>Add something delicious!</small>
+                        </div>
+                    </div>
+
+                    <div class="cart-summary">
+                        <div>
+                            <span>Subtotal</span>
+                            <strong id="dineSubtotal">RM 0.00</strong>
+                        </div>
+
+                        <div class="total-row">
+                            <span>Total</span>
+                            <strong id="dineTotal">RM 0.00</strong>
+                        </div>
+
+                        <p class="payment-note">
+                            ♡ Payment is made at the counter after your meal.
+                        </p>
+
+                        <button type="button" class="checkout-btn" id="dineCheckout">
+                            Place Dine-In Order →
+                        </button>
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+
+        <!-- TAKEAWAY -->
+        <div class="service-panel" id="takeaway">
+
+            <div class="order-heading">
+
+                <div>
+                    <p class="eyebrow">GOODNESS ON THE GO</p>
+                    <h2>Your Favourite Treats, To Go</h2>
+                    <p>Choose your favourites and enjoy them anywhere.</p>
+                </div>
+
+                <div class="takeaway-label">
+                    <span>✦</span> TAKEAWAY ORDER
+                </div>
+
+            </div>
+
+
+            <div class="ordering-layout">
+
+                <!-- TAKEAWAY MENU -->
+                <div class="product-area">
+
+                    <div class="menu-category-heading">
+                        <h3>☕ Coffee Selection</h3>
+                        <p>For your perfect coffee moment.</p>
+                    </div>
+
+                    <div class="product-grid">
+
+                        <div class="product-card">
+                            <img src="americano.jpeg" alt="Americano">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Americano</h4>
+                                <p>Rich espresso blended with hot water.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 9.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Americano" data-price="9" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="iced americano.jpeg" alt="Iced Americano">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Iced Americano</h4>
+                                <p>Espresso, cold water and ice.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 10.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Iced Americano" data-price="10" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="cafe latte.jpeg" alt="Cafe Latte">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Café Latte</h4>
+                                <p>Espresso with creamy steamed milk.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 12.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Café Latte" data-price="12" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="spanish latte.jpeg" alt="Spanish Latte">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Spanish Latte</h4>
+                                <p>Espresso mixed with sweet milk.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 13.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Spanish Latte" data-price="13" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="buttercream latte.jpeg" alt="Buttercream Latte">
+                            <div class="product-info">
+                                <span>COFFEE</span>
+                                <h4>Buttercream Latte</h4>
+                                <p>Signature latte with velvety buttercream.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 14.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Buttercream Latte" data-price="14" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="menu-category-heading">
+                        <h3>🥤 Non-Coffee Selection</h3>
+                        <p>Refreshing drinks for everyone.</p>
+                    </div>
+
+                    <div class="product-grid">
+
+                        <div class="product-card">
+                            <img src="matcha latte.jpeg" alt="Matcha Latte">
+                            <div class="product-info">
+                                <span>NON-COFFEE</span>
+                                <h4>Matcha Latte</h4>
+                                <p>Japanese matcha with creamy milk.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 13.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Matcha Latte" data-price="13" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="chocolate.jpeg" alt="Chocolate">
+                            <div class="product-info">
+                                <span>NON-COFFEE</span>
+                                <h4>Chocolate</h4>
+                                <p>A rich and creamy chocolate drink.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 12.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Chocolate" data-price="12" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="strawberry milk.jpeg" alt="Strawberry Milk">
+                            <div class="product-info">
+                                <span>NON-COFFEE</span>
+                                <h4>Strawberry Milk</h4>
+                                <p>Sweet strawberry and fresh milk.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 11.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Strawberry Milk" data-price="11" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="menu-category-heading">
+                        <h3>🍰 Cakes & Sweet Treats</h3>
+                        <p>A little sweetness makes everything better.</p>
+                    </div>
+
+                    <div class="product-grid">
+
+                        <div class="product-card">
+                            <img src="cheesecake.jpeg" alt="Cheesecake">
+                            <div class="product-info">
+                                <span>CAKE</span>
+                                <h4>Classic Cheesecake</h4>
+                                <p>Soft and creamy with a buttery crust.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 15.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Classic Cheesecake" data-price="15" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="chocolate cake.jpeg" alt="Chocolate Cake">
+                            <div class="product-info">
+                                <span>CAKE</span>
+                                <h4>Chocolate Cake</h4>
+                                <p>Moist chocolate cake with rich cream.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 14.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Chocolate Cake" data-price="14" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="raspberry chuox.jpeg" alt="Raspberry Choux">
+                            <div class="product-info">
+                                <span>PASTRY</span>
+                                <h4>Raspberry Choux</h4>
+                                <p>Delicate pastry with creamy filling.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 10.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="Raspberry Choux" data-price="10" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <img src="french croissant.jpeg" alt="French Croissant">
+                            <div class="product-info">
+                                <span>PASTRY</span>
+                                <h4>French Croissant</h4>
+                                <p>Freshly baked, buttery and flaky.</p>
+                                <div class="product-bottom">
+                                    <strong>RM 8.00</strong>
+                                    <button type="button" class="add-cart-btn" data-name="French Croissant" data-price="8" data-mode="takeaway">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TAKEAWAY CART -->
+                <aside class="cart-panel">
+
+                    <div class="cart-title">
+                        <div>
+                            <p class="eyebrow">YOUR SELECTION</p>
+                            <h3>Your Order</h3>
+                        </div>
+
+                        <span class="cart-count" id="takeCount">0</span>
+                    </div>
+
+                    <div class="cart-items" id="takeCartItems">
+                        <div class="empty-cart">
+                            <span>♡</span>
+                            <p>Your cart is waiting.</p>
+                            <small>Add something delicious!</small>
+                        </div>
+                    </div>
+
+                    <div class="cart-summary">
+
+                        <div>
+                            <span>Subtotal</span>
+                            <strong id="takeSubtotal">RM 0.00</strong>
+                        </div>
+
+                        <div class="total-row">
+                            <span>Total</span>
+                            <strong id="takeTotal">RM 0.00</strong>
+                        </div>
+
+                        <p class="payment-note">
+                            ♡ Pay at the counter when collecting your order.
+                        </p>
+
+                        <button type="button" class="checkout-btn" id="takeCheckout">
+                            Place Takeaway Order →
+                        </button>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h2>Bites n' <span>Sips.</span></h2>
+
+            <p>A Taste of Paris, A Moment to Savour.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="food.html">Our Menu</a>
+                <a href="services.html">Our Services</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="year"></span> Bites n' Sips.
+                All Rights Reserved.
+            </p>
+
+            <p class="footer-credit">
+                Made with ♡ for the love of good food.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- TAKEAWAY ORDER CONFIRMATION MODAL -->
+    <div class="order-modal" id="orderModal">
+
+        <div class="order-modal-content">
+
+            <button type="button" class="close-modal" id="closeOrderModal">
+                &times;
+            </button>
+
+            <p class="modal-brand">BITES N' SIPS</p>
+
+            <h2>Merci beaucoup!</h2>
+
+            <p class="modal-subtitle">
+                Your order has been received ♡
+            </p>
+
+            <div class="order-number-box">
+
+                <span>YOUR ORDER NUMBER</span>
+
+                <h1 id="displayOrderNumber">001</h1>
+
+                <small>ORDER CONFIRMED</small>
+
+            </div>
+
+            <div class="modal-order-details">
+
+                <h3>Your Order</h3>
+
+                <div id="modalOrderItems"></div>
+
+                <div class="modal-total">
+                    <span>Total</span>
+                    <strong id="modalOrderTotal">RM 0.00</strong>
+                </div>
+
+            </div>
+
+            <div class="waiting-box">
+
+                <span>Estimated Waiting Time</span>
+
+                <h3 id="displayWaitingTime">15 - 20 minutes</h3>
+
+            </div>
+
+            <p class="payment-note">
+                Please pay at the counter when collecting your order.
+            </p>
+
+            <button type="button" class="modal-done-btn" id="doneOrderModal">
+                CONTINUE EXPLORING
+            </button>
+
+            <p class="modal-footer">
+                Thank you for choosing Bites n' Sips!
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         CAFE PROMOTION POPUP
+    ====================================== -->
+
+ 
+<!-- CAFE PROMOTION POPUP -->
+<div class="promo-overlay" id="promoPopup">
+
+    <div class="promo-box">
+
+        <button type="button" class="promo-close" id="closePromo"
+                aria-label="Close popup">&times;</button>
+
+        <div class="promo-image">
+	<img src="cafe.png" alt="Bites n' Sips cafe">
+     
+        </div>
+
+        <div class="promo-content">
+
+            <span class="promo-label">WELCOME TO BITES N' SIPS</span>
+
+            <h2>A Little Taste of Paris</h2>
+
+            <p>
+                Good food, lovely drinks and sweet moments.
+                Take a little break from your day and discover
+                your favourite treats with us.
+            </p>
+
+            <div class="promo-divider"></div>
+
+            <span class="promo-highlight">
+                YOUR LITTLE CAFÉ ESCAPE STARTS HERE
+            </span>
+
+            <button type="button" class="promo-order-btn" id="promoOrderBtn">
+                EXPLORE OUR MENU
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+    <!-- JAVASCRIPT: KEEP THIS AT THE BOTTOM -->
+    <script src="services1.js"></script>
+
+</body>
+</html>

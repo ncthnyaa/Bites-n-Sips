@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Bites n' Sips</title>
+    <link rel="icon" type="image/png" href="croissant.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-hero { min-height: 430px; }
+        .page-hero h1 { font-size: clamp(48px, 6vw, 70px); }
+        .story-section { max-width: 1250px; margin: auto; }
+        .story-section .about-image img { min-height: 390px; }
+        .story-note { background: var(--ivory); text-align: center; padding: 75px 8%; }
+        .story-note-inner { max-width: 760px; margin: auto; }
+        .story-note h2 { color: var(--rosewood); font-size: clamp(30px, 4vw, 43px); line-height: 1.2; margin-bottom: 18px; font-weight: 500; }
+        .story-note p { color: var(--soft-brown); font-size: 14px; }
+        .values-section { padding-top: 85px; padding-bottom: 95px; }
+        .values-section .service-card { height: 100%; }
+        .values-section .service-content { text-align: center; }
+        .values-section .service-content h3 { font-size: 22px; }
+        @media (max-width: 750px) {
+            .page-hero { min-height: 380px; }
+            .story-section .about-image img { min-height: 280px; }
+            .values-section { padding-top: 60px; padding-bottom: 65px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="croissant.png" alt="" class="logo-icon">
+                <span>Bites n' Sips</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About Us</a>
+                <a href="services.html">Our Services</a>
+                <a href="food.html">Our Menu</a>
+                <a href="track-order.html">Track Your Order</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <p class="hero-small">NOTRE PETITE HISTOIRE</p>
+                <p class="french-text">Bienvenue chez Bites n' Sips</p>
+                <h1>A Little Taste<br>of France.</h1>
+                <p class="hero-description">
+                    A cosy place for delightful bites, freshly brewed sips
+                    and moments worth savouring.
+                </p>
+                <a href="food.html" class="main-button">Explore Our Menu</a>
+            </div>
+        </section>
+
+        <section class="about section story-section">
+            <div class="about-image">
+                <img src="cafe.png" alt="The warm and welcoming Bites n' Sips café">
+            </div>
+            <div class="about-content">
+                <p class="eyebrow">THE STORY BEHIND OUR CAFÉ</p>
+                <h2>Where Every Little Moment <em>Matters.</em></h2>
+                <p>
+                    Inspired by the charm of French cafés, Bites n' Sips was
+                    created around a simple idea: bringing people together
+                    over good food, comforting drinks and a welcoming space.
+                </p>
+                <p>
+                    From a flaky pastry to a favourite cup of coffee, we
+                    believe that the little things can make an ordinary day
+                    feel a little more special.
+                </p>
+                <p>
+                    Whether you're meeting friends, taking a quiet break or
+                    treating yourself to something sweet, we're happy to be
+                    part of your moment.
+                </p>
+            </div>
+        </section>
+
+        <section class="story-note">
+            <div class="story-note-inner">
+                <p class="eyebrow">NOTRE PETIT BONHEUR</p>
+                <h2>A café to slow down, sip, and savour.</h2>
+                <p>
+                    At Bites n' Sips, it's not just about what's on the table.
+                    It's about enjoying good company, taking a breather and
+                    making lovely memories, one visit at a time.
+                </p>
+            </div>
+        </section>
+
+        <section class="values-section section">
+            <div class="section-heading">
+                <p class="eyebrow">THE BITS THAT MAKE US</p>
+                <h2>What Makes Us <em>Special</em></h2>
+                <p>A little something for every kind of café moment.</p>
+            </div>
+            <div class="service-container">
+                <div class="service-card">
+                    <div class="service-content">
+                        <p class="service-label">01 — OUR BITES</p>
+                        <h3>Little Treats</h3>
+                        <p>Enjoy delightful bites and sweet treats that make your café visit even better.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-content">
+                        <p class="service-label">02 — OUR SIPS</p>
+                        <h3>Comfort in a Cup</h3>
+                        <p>Take a moment for yourself with a comforting drink, freshly prepared to enjoy.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-content">
+                        <p class="service-label">03 — OUR SPACE</p>
+                        <h3>A Cosy Escape</h3>
+                        <p>Settle in, catch up with someone or simply enjoy a little time away from the rush.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="service-button">
+                <a href="services.html" class="main-button">Discover Our Services →</a>
+            </div>
+        </section>
+
+        <section class="experience">
+            <div class="experience-content">
+                <p class="eyebrow">UN MOMENT DE BONHEUR</p>
+                <h2>Come for the Bites.<br>Stay for the Moments.</h2>
+                <p>We look forward to welcoming you to Bites n' Sips.</p>
+                <a href="contact.html" class="light-button">Get in Touch</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2>Bites n' Sips</h2>
+            <p class="footer-tagline">A Taste of Paris, A Moment to Savour.</p>
+            <p class="copyright">© <span id="year"></span> Bites n' Sips. All Rights Reserved.</p>
+            <p class="footer-credit">Made with ♡ for the love of good food.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

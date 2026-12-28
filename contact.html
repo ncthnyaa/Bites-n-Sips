@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Bites n' Sips</title>
+    <link rel="icon" type="image/png" href="croissant.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-hero { min-height: 410px; }
+        .contact-main { background: var(--ivory); }
+        .contact-intro { max-width: 720px; margin: 0 auto 45px; text-align: center; }
+        .contact-intro h2 { color: var(--rosewood); font-size: clamp(32px, 4vw, 44px); line-height: 1.2; margin-bottom: 16px; font-weight: 500; }
+        .contact-intro p { color: var(--soft-brown); font-size: 14px; }
+        .email-card { max-width: 720px; margin: auto; padding: 48px 35px; text-align: center; background: var(--background); border: 1px solid var(--beige); }
+        .email-number { font-family: 'Playfair Display', Georgia, serif; font-size: 24px; color: var(--dusty-rose); }
+        .email-card h3 { color: var(--rosewood); font-size: 25px; margin: 12px 0; }
+        .email-card p { color: var(--soft-brown); font-size: 14px; margin-bottom: 22px; }
+        .email-address { display: inline-block; color: var(--muted-rose); font-weight: 700; font-size: clamp(14px, 2vw, 17px); overflow-wrap: anywhere; margin-bottom: 25px; }
+        .email-address:hover { color: var(--rosewood); }
+        .contact-footnote { text-align: center; color: var(--soft-brown); font-size: 13px; margin-top: 28px; }
+        @media (max-width: 750px) {
+            .page-hero { min-height: 360px; }
+            .email-card { padding: 38px 22px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="croissant.png" alt="" class="logo-icon">
+                <span>Bites n' Sips</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Our Services</a>
+                <a href="food.html">Our Menu</a>
+                <a href="track-order.html">Track Your Order</a>
+                <a href="contact.html" class="active">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <p class="hero-small">NOUS VOUS ATTENDONS</p>
+                <p class="french-text">We'd love to hear from you</p>
+                <h1>Let's Say<br>Bonjour.</h1>
+                <p class="hero-description">
+                    Have a question or something you'd like to share?
+                    We'd be delighted to hear from you.
+                </p>
+            </div>
+        </section>
+
+        <section class="contact-main section">
+            <div class="contact-intro">
+                <p class="eyebrow">RESTONS EN CONTACT</p>
+                <h2>Drop Us a Little Note.</h2>
+                <p>
+                    Whether it's an enquiry, feedback or just a little hello,
+                    feel free to reach out. Our inbox is always open for you.
+                </p>
+            </div>
+
+            <div class="email-card">
+                <span class="email-number">01</span>
+                <h3>Send Us an Email</h3>
+                <p>The best way to get in touch with Bites n' Sips is through email.</p>
+                <a class="email-address" href="mailto:bitesnsips.cafe0425@gmail.com">
+                    bitesnsips.cafe0425@gmail.com
+                </a>
+                <br>
+                <a class="main-button" href="mailto:bitesnsips.cafe0425@gmail.com">Email Us</a>
+            </div>
+
+            <p class="contact-footnote">Thank you for thinking of Bites n' Sips. We look forward to hearing from you! ♡</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2>Bites n' Sips</h2>
+            <p class="footer-tagline">A Taste of Paris, A Moment to Savour.</p>
+            <p class="copyright">© <span id="year"></span> Bites n' Sips. All Rights Reserved.</p>
+            <p class="footer-credit">Made with ♡ for the love of good food.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
